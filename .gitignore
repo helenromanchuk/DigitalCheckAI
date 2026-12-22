@@ -11,3 +11,7 @@ pdf/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Receipts exported from the stores (personal data)
+costco-*.json
+safeway-*.json

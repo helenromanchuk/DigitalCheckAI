@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>DigitalCheckAI</title>
+  <style>
+    body { width: 260px; margin: 0; padding: 16px; font: 14px/1.4 system-ui, sans-serif; color: #0f172a; background: #fff; }
+    h1 { margin: 0 0 12px; font-size: 16px; }
+    label { display: block; margin-bottom: 10px; }
+    input { display: block; box-sizing: border-box; width: 100%; margin-top: 4px; padding: 6px; font: inherit; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 6px; background: #1d4ed8; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+    p { margin: 10px 0 0; font-size: 12px; color: #475569; }
+    #error { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <h1>Чеки Costco</h1>
+  <form id="form">
+    <label>С даты <input type="date" id="start" required></label>
+    <label>По дату <input type="date" id="end" required></label>
+    <button type="submit">Скачать с Costco</button>
+  </form>
+  <p id="error" role="alert"></p>
+  <p>Откроется вкладка Costco. Войдите в аккаунт, если потребуется. Чеки сохранятся в файл на этом компьютере.</p>
+  <script src="lib.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

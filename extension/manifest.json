@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "DigitalCheckAI: чеки Costco (прототип)",
+  "version": "0.1.0",
+  "description": "Скачивает ваши чеки и онлайн-заказы Costco в JSON-файл для импорта в DigitalCheckAI.",
+  "minimum_chrome_version": "111",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["https://www.costco.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "DigitalCheckAI", "default_popup": "popup.html" }
+}
