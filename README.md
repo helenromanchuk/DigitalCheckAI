@@ -102,6 +102,8 @@ flowchart LR
 4. The classifier sends only new items to Gemini in batches (or uses a keyword fallback when no key is set or the API call fails). Manual edits (`is_manual_override`) are never overwritten.
 5. After a Safeway sync or a JSON import, product images are downloaded to `data/images`. Statistics, search and membership analytics are SQL aggregations over the local database.
 
+A design for running the server and the client on two computers (not implemented yet) is in [docs/client-server-architecture.md](docs/client-server-architecture.md) (in Russian).
+
 ## Quick start
 
 Requires **Python 3.11+**. Works on Windows, macOS and Linux. Sync opens a visible browser window for signing in, so it needs a desktop session (on Linux, an X11 or Wayland display).
